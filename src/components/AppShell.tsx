@@ -12,9 +12,9 @@ export function AppShell({
   navRight?: React.ReactNode;
 }) {
   return (
-    <div className="grain min-h-screen">
+    <div className="grain min-h-screen flex flex-col">
       <TopNav backHref={backHref} right={navRight} />
-      <main>{children}</main>
+      <main className="flex-1">{children}</main>
       <Footer />
     </div>
   );

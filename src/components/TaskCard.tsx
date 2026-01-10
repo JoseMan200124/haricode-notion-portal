@@ -26,12 +26,14 @@ export function TaskCard({
             animate: { opacity: 1, y: 0 },
             transition: { duration: 0.28, ease: "easeOut" },
           })}
-      className="relative overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-6 shadow-soft"
+      className="group relative overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-5 shadow-soft transition hover:border-white/15 hover:bg-white/7"
     >
       <div className={`absolute inset-x-0 top-0 h-[2px] ${accentClass} opacity-80`} />
 
       <div className="flex items-start justify-between gap-4">
-        <h3 className="text-base font-semibold leading-snug">{task.title}</h3>
+        <h3 className="text-[15px] font-semibold leading-snug tracking-tight">
+          {task.title}
+        </h3>
       </div>
 
       {task.tags.length > 0 && (
